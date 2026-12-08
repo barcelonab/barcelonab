@@ -59,7 +59,7 @@
 
 <h3>📂 Featured Projects</h3>
 
-<b>[Cost and Revenue Summary](https://app.fabric.microsoft.com/view?r=eyJrIjoiOWY3OThiYjMtNzM4NS00NTViLWE1NzYtZmZkNzVhM2NhNmUzIiwidCI6IjBiNGQ5NWQzLTE0YzctNDY2Ny1hZjdmLTM5YWVmZDk2ZGJkNiIsImMiOjZ9)</b>   
+<b>[Cost and Revenue Summary](https://app.fabric.microsoft.com/view?r=eyJrIjoiOTdhYjRmOTYtMTNkNS00MzNkLWIzOTgtODg0NWJlYzFhY2E2IiwidCI6IjBiNGQ5NWQzLTE0YzctNDY2Ny1hZjdmLTM5YWVmZDk2ZGJkNiIsImMiOjZ9)</b>   
 <b>[Price Comparison](https://app.fabric.microsoft.com/view?r=eyJrIjoiZmJiZWYyYmItM2M3YS00N2ZiLWJkNTItYWY0NjhhNjVhYWZkIiwidCI6IjBiNGQ5NWQzLTE0YzctNDY2Ny1hZjdmLTM5YWVmZDk2ZGJkNiIsImMiOjZ9)</b>   
 <b>[Weekly Sales Forecast](https://app.fabric.microsoft.com/view?r=eyJrIjoiYWM1MTdlY2MtMTMwNy00ZGE3LWE0MjAtNmY4NWU0MjRlZWJjIiwidCI6IjBiNGQ5NWQzLTE0YzctNDY2Ny1hZjdmLTM5YWVmZDk2ZGJkNiIsImMiOjZ9)</b>   
 <b>[Worldwide Earthquake Events](https://github.com/barcelonab/Worldwide-Earthquake-Events)</b>   
